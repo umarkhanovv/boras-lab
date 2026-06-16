@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(curl *)",
+      "Skill(deep-research)",
+      "Skill(code-review)",
+      "Skill(simplify)",
+      "Bash(gh repo *)"
+    ]
+  }
+}

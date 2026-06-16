@@ -1,0 +1,1 @@
+# WebSocket module - Redis listener stub
