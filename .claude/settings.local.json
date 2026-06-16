@@ -6,7 +6,10 @@
       "Skill(deep-research)",
       "Skill(code-review)",
       "Skill(simplify)",
-      "Bash(gh repo *)"
+      "Bash(gh repo *)",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(git add *)"
     ]
   }
 }
